@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIBICO — Termini di Servizio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F9F8F5;
+      color: #2a2a2a;
+      line-height: 1.7;
+      padding: 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    }
+    .logo { text-align: center; margin-bottom: 32px; }
+    .logo h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #2f5350;
+      letter-spacing: -1px;
+    }
+    .logo span { color: #a65b4b; }
+    .version {
+      text-align: center;
+      color: #888;
+      font-size: 0.9rem;
+      margin-bottom: 40px;
+    }
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .lang-btn {
+      padding: 8px 24px;
+      border-radius: 20px;
+      border: 2px solid #2f5350;
+      background: transparent;
+      color: #2f5350;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active { background: #2f5350; color: #fff; }
+    .section { display: none; }
+    .section.active { display: block; }
+    h2 {
+      font-size: 1.4rem;
+      color: #2f5350;
+      margin: 32px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #f0ede8;
+    }
+    h3 {
+      font-size: 1rem;
+      color: #a65b4b;
+      margin: 24px 0 8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    p { margin-bottom: 12px; color: #444; }
+    .highlight {
+      background: #f0ede8;
+      border-left: 4px solid #2f5350;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      color: #2f5350;
+      font-weight: 500;
+    }
+    .contact {
+      text-align: center;
+      margin-top: 40px;
+      padding: 24px;
+      background: #f0ede8;
+      border-radius: 12px;
+    }
+    .contact a { color: #2f5350; font-weight: 700; text-decoration: none; }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: #aaa;
+      font-size: 0.85rem;
+    }
+    .nav-link {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .nav-link a {
+      color: #a65b4b;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <h1>VIBI<span>CO</span></h1>
+    </div>
+    <p class="version">Termini di Servizio — Versione 1.0 — Luglio 2026</p>
+
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="showLang('it', this)">🇮🇹 Italiano</button>
+      <button class="lang-btn" onclick="showLang('en', this)">🇬🇧 English</button>
+    </div>
+
+    <!-- ITALIANO -->
+    <div id="it" class="section active">
+      <h2>Termini di Servizio</h2>
+
+      <h3>1. Uso dell'app</h3>
+      <p>VIBICO è un'applicazione per la registrazione personale di esperienze di degustazione di vino, birra, cocktail e altre bevande. L'app è destinata a uso personale e non commerciale. Sei responsabile dei contenuti che inserisci (foto, note, valutazioni, posizioni).</p>
+
+      <h3>2. Età minima</h3>
+      <p>VIBICO tratta contenuti relativi a bevande alcoliche. Utilizzando l'app dichiari di avere l'età legale per il consumo di alcolici nel tuo paese di residenza.</p>
+
+      <h3>3. Consumo responsabile</h3>
+      <div class="highlight">VIBICO promuove l'apprezzamento consapevole delle bevande e non incoraggia in alcun modo il consumo eccessivo di alcol. Bevi responsabilmente: il gusto è nel sorso, non nella quantità.</div>
+
+      <h3>4. Dati e responsabilità</h3>
+      <p>I tuoi dati sono salvati localmente sul tuo dispositivo. Lo sviluppatore non è responsabile di eventuali perdite di dati causate da malfunzionamenti, smarrimento o sostituzione del dispositivo, disinstallazione dell'app o mancata attivazione del backup opzionale. Ti consigliamo di attivare il backup per proteggere i tuoi dati.</p>
+      <p>La condivisione di schede di degustazione con altri utenti avviene su tua iniziativa ed è sotto la tua responsabilità.</p>
+
+      <h3>5. Proprietà intellettuale</h3>
+      <p>Il nome VIBICO, il logo, il design e l'applicazione sono di proprietà di Serena Bosca. Non è consentito copiare, distribuire o modificare l'app o i suoi elementi grafici senza autorizzazione.</p>
+
+      <h3>6. Limitazione di responsabilità</h3>
+      <p>L'app è fornita "così com'è", senza garanzie di alcun tipo. Lo sviluppatore non è responsabile per danni diretti o indiretti derivanti dall'uso dell'app.</p>
+
+      <h3>7. Modifiche ai termini</h3>
+      <p>Questi termini possono essere aggiornati in futuro. Le modifiche saranno comunicate tramite aggiornamento dell'app. La data di versione in cima indica l'ultima modifica.</p>
+
+      <div class="contact">
+        <p>Per domande contatta:</p>
+        <a href="mailto:srn.bosca@gmail.com">srn.bosca@gmail.com</a>
+      </div>
+
+      <div class="nav-link">
+        <a href="index.html">← Privacy Policy</a>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="section">
+      <h2>Terms of Service</h2>
+
+      <h3>1. Use of the app</h3>
+      <p>VIBICO is an application for personally recording tasting experiences of wine, beer, cocktails, and other beverages. The app is intended for personal, non-commercial use. You are responsible for the content you enter (photos, notes, ratings, locations).</p>
+
+      <h3>2. Minimum age</h3>
+      <p>VIBICO handles content related to alcoholic beverages. By using the app you declare that you are of legal drinking age in your country of residence.</p>
+
+      <h3>3. Responsible consumption</h3>
+      <div class="highlight">VIBICO promotes the mindful appreciation of beverages and does not in any way encourage excessive alcohol consumption. Drink responsibly: taste is in the sip, not in the quantity.</div>
+
+      <h3>4. Data and responsibility</h3>
+      <p>Your data is stored locally on your device. The developer is not responsible for any data loss caused by device malfunction, loss or replacement, app uninstallation, or failure to enable the optional backup. We recommend enabling backup to protect your data.</p>
+      <p>Sharing tasting entries with other users is done at your initiative and under your responsibility.</p>
+
+      <h3>5. Intellectual property</h3>
+      <p>The VIBICO name, logo, design, and application are the property of Serena Bosca. Copying, distributing, or modifying the app or its graphic elements without authorization is not permitted.</p>
+
+      <h3>6. Limitation of liability</h3>
+      <p>The app is provided "as is", without warranties of any kind. The developer is not liable for any direct or indirect damages arising from the use of the app.</p>
+
+      <h3>7. Changes to the terms</h3>
+      <p>These terms may be updated in the future. Changes will be communicated via an app update. The version date at the top indicates the last modification.</p>
+
+      <div class="contact">
+        <p>For inquiries, contact:</p>
+        <a href="mailto:srn.bosca@gmail.com">srn.bosca@gmail.com</a>
+      </div>
+
+      <div class="nav-link">
+        <a href="index.html">← Privacy Policy</a>
+      </div>
+    </div>
+
+    <footer>© 2026 Serena Bosca — VIBICO</footer>
+  </div>
+
+  <script>
+    function showLang(lang, btn) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
